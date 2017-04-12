@@ -18,7 +18,6 @@ The most convenient method for using Jackson is to use Maven repositories and bu
 
 ### Stable versions
 
-Note: designation in parenthesis indicates whether new patch releases may be issued for branch -- typically we try to keep 2 open branches.
+Note: designation in parenthesis indicates whether new patch releases may be issued for branch.
 
-* [[5.0.1 | http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.0.1/woodstox-core-5.0.1.jar ]] (02-Apr-2015) (open branch)
-
+* [[5.0.3 | http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.0.3/woodstox-core-5.0.3.jar ]] (23-Aug-2016) (open branch)
