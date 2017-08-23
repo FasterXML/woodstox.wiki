@@ -10,7 +10,14 @@ For alternate licensing arrangements, please contact `info` at `fasterxml.com`: 
 
 ### Javadocs
 
-* [[5.0 | http://FasterXML.github.com/woodstox/javadoc/5.0/]]
+* [5.0](http://FasterXML.github.com/woodstox/javadoc/5.0/)
+
+### Usage documentation
+
+* Configuration properties for Woodstox:
+    * [Regular Stax properties](https://medium.com/@cowtowncoder/configuring-woodstox-xml-parser-basic-stax-properties-39bdf88c18ec)
+    * [Stax2 properties](r)
+    * [Woodstox-specific properties](https://medium.com/@cowtowncoder/configuring-woodstox-xml-parser-woodstox-specific-properties-1ce5030a5173)
 
 ## Download
 
