@@ -16,7 +16,7 @@ For alternate licensing arrangements, please contact `info` at `fasterxml.com`: 
 
 * Configuration properties for Woodstox:
     * [Regular Stax properties](https://medium.com/@cowtowncoder/configuring-woodstox-xml-parser-basic-stax-properties-39bdf88c18ec)
-    * [Stax2 properties](r)
+    * [Stax2 properties](https://medium.com/@cowtowncoder/configuring-woodstox-xml-parser-stax2-properties-c80ef5a32ef1)
     * [Woodstox-specific properties](https://medium.com/@cowtowncoder/configuring-woodstox-xml-parser-woodstox-specific-properties-1ce5030a5173)
 
 ## Download
