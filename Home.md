@@ -10,6 +10,7 @@ For alternate licensing arrangements, please contact `info` at `fasterxml.com`: 
 
 ### Javadocs
 
+* [5.1](http://FasterXML.github.com/woodstox/javadoc/5.1/) (NEW! 31-Mar-2018)
 * [5.0](http://FasterXML.github.com/woodstox/javadoc/5.0/)
 
 ### Usage documentation
@@ -27,4 +28,5 @@ The most convenient method for using Jackson is to use Maven repositories and bu
 
 Note: designation in parenthesis indicates whether new patch releases may be issued for branch.
 
-* [[5.0.3 | http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.0.3/woodstox-core-5.0.3.jar ]] (23-Aug-2016) (open branch)
+* [5.1.0](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.1.0/woodstox-core-5.1.0.jar) (31-Mar-2018)
+* [5.0.3](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.0.3/woodstox-core-5.0.3.jar) (23-Aug-2016)
