@@ -12,6 +12,7 @@ Woodstox follows [Apache versioning](https://apr.apache.org/versioning.html) con
 
 Release notes for 5.x releases:
 
+* [5.3](Woodstox-Release-5.3) (15-Jul-2019)
 * [5.2](Woodstox-Release-5.2) (02-Nov-2018)
 * [5.1](Woodstox-Release-5.1) (03-Mar-2018)
 
@@ -19,6 +20,7 @@ Release notes for 5.x releases:
 
 ### Javadocs
 
+* 5.3: no API changes, refer to 5.2 javadocs
 * [5.2](http://FasterXML.github.com/woodstox/javadoc/5.2/) (NEW! 02-Nov-2018)
 * [5.1](http://FasterXML.github.com/woodstox/javadoc/5.1/)
 * [5.0](http://FasterXML.github.com/woodstox/javadoc/5.0/)
