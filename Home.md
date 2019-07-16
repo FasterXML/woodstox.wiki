@@ -40,9 +40,10 @@ The most convenient method for using Jackson is to use Maven repositories and bu
 
 Open branches:
 
-* [5.2.0](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.2.0/woodstox-core-5.2.0.jar) (02-Nov-2018) (open branch)
+* [5.3.0](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.3.0/woodstox-core-5.3.0.jar) (15-Jul-2019) (open branch)
 
 Closed branches:
 
-* [5.1.0](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.1.0/woodstox-core-5.1.0.jar) (31-Mar-2018)
-* [5.0.3](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.0.3/woodstox-core-5.0.3.jar) (23-Aug-2016)
+* [5.2.1](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.2.1/woodstox-core-5.2.1.jar) (May 2019)
+* [5.1.0](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.1.0/woodstox-core-5.1.0.jar) (March 2018)
+* [5.0.3](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.0.3/woodstox-core-5.0.3.jar) (Aug 2016)
