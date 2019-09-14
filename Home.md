@@ -4,8 +4,6 @@
 
 Woodstox is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt).
 
-For alternate licensing arrangements, please contact `info` at `fasterxml.com`: commercial licensing is also available.
-
 ## Releases
 
 Woodstox follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](http://semver.org/) from external user perspective.
