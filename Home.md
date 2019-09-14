@@ -8,11 +8,12 @@ Woodstox is licensed under Apache License 2.0 (http://www.apache.org/licenses/LI
 
 Woodstox follows [Apache versioning](https://apr.apache.org/versioning.html) convention, and similar to [Semantic Versioning](http://semver.org/) from external user perspective.
 
-Release notes for 5.x releases:
+Release notes:
 
-* [5.3](Woodstox-Release-5.3) (15-Jul-2019)
-* [5.2](Woodstox-Release-5.2) (02-Nov-2018)
-* [5.1](Woodstox-Release-5.1) (03-Mar-2018)
+* [6.0.x](Woodstox-Release-6.0)
+* [5.3.x](Woodstox-Release-5.3)
+* [5.2.x](Woodstox-Release-5.2)
+* [5.1.x](Woodstox-Release-5.1)
 
 ## Documentation
 
