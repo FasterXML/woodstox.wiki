@@ -8,7 +8,15 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ## Releases
 
-### 6.0.1
+### 6.0.3 (not yet released)
+
+* [#88](../issues/88): Missing closing quote for attribute values during in Validating output mode
+
+### 6.0.2 (12-Oct-2019)
+
+* [#85](../issues/85): OSGi dependency on relaxng should be `optional`
+
+### 6.0.1 (14-Sep-2019)
 
 * [#82](../issues/82): Recycled buffers in XMLStreamWriter are colliding between multiple writer
   instances when used in an Akka stream
