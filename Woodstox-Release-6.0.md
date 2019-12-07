@@ -8,9 +8,11 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ## Releases
 
-### 6.0.3 (not yet released)
+### 6.0.3 (07-Dec-2019)
 
 * [#88](../issues/88): Missing closing quote for attribute values during in Validating output mode
+* [#93](../issues/93): Stax2 `maxAttributeSize` limit is only vaguely respected
+* [#97](../issues/97): `copyEventFromReader()` `ArrayIndexOutOfBoundsException`
 
 ### 6.0.2 (12-Oct-2019)
 
