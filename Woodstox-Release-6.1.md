@@ -8,6 +8,10 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ## Releases
 
-### 6.1.0 (27-Feb-2019)
+### 6.1.1 (28-Feb-2019)
 
 * [#96](../issues/96): woodstox-core.jar 6.0.2 uses JDK-11 removed internal APIs
+
+### 6.1.0 (27-Feb-2019)
+
+Version not to be used, due to problem with attempted fix for issue [#96] (see above for `6.1.1`)
