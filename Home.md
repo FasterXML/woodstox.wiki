@@ -10,6 +10,7 @@ Woodstox follows [Apache versioning](https://apr.apache.org/versioning.html) con
 
 Release notes:
 
+* [6.2.x](Woodstox-Release-6.2)
 * [6.1.x](Woodstox-Release-6.1)
 * [6.0.x](Woodstox-Release-6.0)
 * [5.3.x](Woodstox-Release-5.3)
@@ -20,6 +21,7 @@ Release notes:
 
 ### Javadocs
 
+* [6.2](http://FasterXML.github.com/woodstox/javadoc/6.1/)
 * [6.1](http://FasterXML.github.com/woodstox/javadoc/6.1/) (no changes since 6.0)
 * [6.0](http://FasterXML.github.com/woodstox/javadoc/6.0/)
 * 5.3: no API changes, refer to 5.2 javadocs
@@ -42,12 +44,13 @@ The most convenient method for using Jackson is to use Maven repositories and bu
 
 Open branches:
 
-* [6.1.0](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.1.0/woodstox-core-6.1.0.jar) (14-Sep-2019)
+* [6.2.0](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.2.0/woodstox-core-6.2.0.jar) (25-Apr-2020)
 * [5.3.0](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.3.0/woodstox-core-5.3.0.jar) (15-Jul-2019)
 
 Closed branches:
 
-* [6.0.1](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.0.1/woodstox-core-6.0.1.jar) (14-Sep-2019)
+* [6.1.1](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.1.1/woodstox-core-6.1.1.jar) (28-Feb-2020)
+* [6.0.3](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.0.3/woodstox-core-6.0.3.jar) (07-Dec-2019)
 * [5.2.1](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.2.1/woodstox-core-5.2.1.jar) (May 2019)
 * [5.1.0](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.1.0/woodstox-core-5.1.0.jar) (March 2018)
 * [5.0.3](http://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.0.3/woodstox-core-5.0.3.jar) (Aug 2016)
