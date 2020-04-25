@@ -21,7 +21,7 @@ Release notes:
 
 ### Javadocs
 
-* [6.2](http://FasterXML.github.com/woodstox/javadoc/6.1/)
+* [6.2](http://FasterXML.github.com/woodstox/javadoc/6.2/)
 * [6.1](http://FasterXML.github.com/woodstox/javadoc/6.1/) (no changes since 6.0)
 * [6.0](http://FasterXML.github.com/woodstox/javadoc/6.0/)
 * 5.3: no API changes, refer to 5.2 javadocs
