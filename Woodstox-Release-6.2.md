@@ -9,7 +9,13 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ## Releases
 
-### 6.2.0 (25-Apr-2019)
+### 6.2.1 (13-May-2020)
+
+* [#107](../issues/107): Sub-optimal exception with `WstxOutputProperties.P_OUTPUT_VALIDATE_NAMES`
+* [#108](../issues/108): Repairing `XMLStreamWriter` tries to bind `xml` namespace URI
+* Upgrade stax2-api dependency to 4.2.1
+
+### 6.2.0 (25-Apr-2020)
 
 * [#103](../issues/103): Issue caused by MSV shading
 * [#104](../issues/104): `NullPointerException` in `DTDValidator.validateElementEnd()` for element undefined in DTD
