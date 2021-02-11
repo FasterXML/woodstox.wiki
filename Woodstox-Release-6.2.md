@@ -9,6 +9,14 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ## Releases
 
+### 6.2.4 (11-Feb-2021)
+
+* [#122](../issues/122): Expected either attr limit (2147483647) >= currAttrSize (0) OR >= outBuf.length (96)
+
+### 6.2.3 (16-Oct-2020)
+
+* [#117](../issues/117): Problem with `Stax2ByteArraySource`, encodings other than UTF-8
+
 ### 6.2.2 (13-Oct-2020)
 
 * [#112](../issues/112): Max attributes per element limit only loosely enforced
