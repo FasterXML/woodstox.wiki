@@ -9,6 +9,10 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ## Releases
 
+### 6.2.5 (not yet released)
+
+* [#123](../issues/123): NPE for content that only has XML declaration and unknown encoding
+
 ### 6.2.4 (11-Feb-2021)
 
 * [#122](../issues/122): Expected either attr limit (2147483647) >= currAttrSize (0) OR >= outBuf.length (96)
