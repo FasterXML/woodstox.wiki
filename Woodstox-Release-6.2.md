@@ -9,9 +9,15 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ## Releases
 
-### 6.2.5 (not yet released)
+### 6.2.6 (not yet released)
+
+* [#125](../issues/125): `ArrayIndexOutOfBoundsException` for UTF-32 encoded data
+* [#127](../issues/127): Invalid attributes producing extra null characters during DTD validation
+
+### 6.2.5 (06-Apr-2021)
 
 * [#123](../issues/123): NPE for content that only has XML declaration and unknown encoding
+* [#124](../issues/124): ArrayIndexOutOfBoundsException for 4-byte UTF-8 character at end of CDATA
 
 ### 6.2.4 (11-Feb-2021)
 
