@@ -9,6 +9,10 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ## Releases
 
+### 6.2.7 (20-Nov-2021)
+
+* [132](../issues/132): `copyEventFromReader()` Processing Instruction event bug
+
 ### 6.2.6 (19-Apr-2021)
 
 * [#125](../issues/125): `ArrayIndexOutOfBoundsException` for UTF-32 encoded data
