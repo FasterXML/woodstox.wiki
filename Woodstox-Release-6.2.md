@@ -9,6 +9,10 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ## Releases
 
+### 6.2.8 (13-Jan-2022)
+
+* [136](../issues/136): `com.ctc.wstx.evt` is not exported in `module-info.java`
+
 ### 6.2.7 (20-Nov-2021)
 
 * [132](../issues/132): `copyEventFromReader()` Processing Instruction event bug
