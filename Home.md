@@ -10,7 +10,8 @@ Woodstox follows [Apache versioning](https://apr.apache.org/versioning.html) con
 
 Release notes:
 
-* [6.2.x](Woodstox-Release-6.2)
+* [6.3.x](Woodstox-Release-6.3) (last: 6.3.0)
+* [6.2.x](Woodstox-Release-6.2) (last: 6.2.8)
 * [6.1.x](Woodstox-Release-6.1)
 * [6.0.x](Woodstox-Release-6.0)
 * [5.3.x](Woodstox-Release-5.3)
@@ -21,6 +22,7 @@ Release notes:
 
 ### Javadocs
 
+* [6.3](https://fasterxml.github.io/woodstox/javadoc/6.3/) (no changes since 6.2)
 * [6.2](https://fasterxml.github.io/woodstox/javadoc/6.2/)
 * [6.1](https://fasterxml.github.io/woodstox/javadoc/6.1/) (no changes since 6.0)
 * [6.0](https://fasterxml.github.io/woodstox/javadoc/6.0/)
