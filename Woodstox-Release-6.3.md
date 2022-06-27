@@ -10,4 +10,7 @@ Woodstox 6.0 runs on JDK/JVM 6, but requires JDK 8 to build (to add `module-info
 
 ### 6.3.0 (27-Jun-2022)
 
-* [136](../issues/136): 
+* [133](../issues/133): Update "org.osgi.core" dependency from one published in 2009 to something newer
+* [142](../issues/142): `XMLEventReader` always returns the full content in text events, even if coalescing disabled
+* [147](../issues/147): Typo: "expected" misspelled as "excepted"
+* [151](../issues/151): Add standard osgi.serviceloader OSGi metadata for provided services
