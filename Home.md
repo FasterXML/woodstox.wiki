@@ -10,7 +10,8 @@ Woodstox follows [Apache versioning](https://apr.apache.org/versioning.html) con
 
 Release notes:
 
-* [6.5.x](Woodstox-Release-6.5) (last: 6.5.0 -- 14-Jan-2023)
+* [6.6.x](Woodstox-Release-6.6) (last: 6.6.0 -- 16-Jan-2024)
+* [6.5.x](Woodstox-Release-6.5) (last: 6.5.1 -- 19-Apr-2023)
 * [6.4.x](Woodstox-Release-6.4) (last: 6.4.0)
 * [6.3.x](Woodstox-Release-6.3) (last: 6.3.1)
 * [6.2.x](Woodstox-Release-6.2) (last: 6.2.8)
@@ -24,6 +25,7 @@ Release notes:
 
 ### Javadocs
 
+* [6.6](https://fasterxml.github.io/woodstox/javadoc/6.6/)
 * [6.5](https://fasterxml.github.io/woodstox/javadoc/6.5/) (no changes since 6.4)
 * [6.4](https://fasterxml.github.io/woodstox/javadoc/6.4/) (minimal changes since 6.3)
 * [6.3](https://fasterxml.github.io/woodstox/javadoc/6.3/) (no changes since 6.2)
@@ -50,12 +52,13 @@ The most convenient method for using Jackson is to use Maven repositories and bu
 
 Open branches:
 
-* [6.5.0](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.5.0/woodstox-core-6.5.0.jar) (14-Jan-2023)
-* [6.4.0](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.4.0/woodstox-core-6.4.0.jar) (24-Oct-2022)
+* [6.6.0](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.6.0/woodstox-core-6.6.0.jar) (15-Jan-2024)
 * [5.4.0](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/5.4.0/woodstox-core-5.4.0.jar) (24-Oct-2022)
 
 Closed branches:
 
+* [6.5.1](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.5.1/woodstox-core-6.5.1.jar) (19-Apr-2023)
+* [6.4.0](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.4.0/woodstox-core-6.4.0.jar) (24-Oct-2022)
 * [6.3.1](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.3.1/woodstox-core-6.3.1.jar) (13-Aug-2022)
 * [6.2.8](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.2.8/woodstox-core-6.2.8.jar) (13-Jan-2022)
 * [6.1.1](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.1.1/woodstox-core-6.1.1.jar) (28-Feb-2020)
