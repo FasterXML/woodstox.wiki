@@ -6,6 +6,10 @@ No changes since 6.5
 
 ## Releases
 
+### 6.6.2 (26-Mar-2024)
+
+* [#200](../issues/200): Fix shading of `isorelax` dependency (and other msv-core components)
+
 ### 6.6.1 (26-Feb-2024)
 
 * [#193](../issues/193): Module `com.ctc.wstx` does not read a module that exports `com.ctc.wstx.shaded.msv.org_isorelax.verifier`
