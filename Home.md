@@ -27,7 +27,7 @@ Release notes:
 
 ### Javadocs
 
-* [7.0](https://fasterxml.github.io/woodstox/javadoc/7.0/)
+* [7.0](https://fasterxml.github.io/woodstox/javadoc/7.0/) (no changes since 6.6 but requires Java 8)
 * [6.6](https://fasterxml.github.io/woodstox/javadoc/6.6/)
 * [6.5](https://fasterxml.github.io/woodstox/javadoc/6.5/) (no changes since 6.4)
 * [6.4](https://fasterxml.github.io/woodstox/javadoc/6.4/) (minimal changes since 6.3)
