@@ -9,7 +9,7 @@ XMLOutputFactory outputF = XMLOutputFactory.newFactory();
 outputF.setProperty(<property-to-set>, <value>);
 ```
 
-where `property-to-set` is a String with one of pre-defined constant values. Value is often of type `Boolean`, but not always: this depends on configuration setting in question.
+where `property-to-set` is a `String` with one of pre-defined constant values. Value is often of type `Boolean`, but not always: this depends on configuration setting in question.
 
 These constants can be divided into 3 different groups:
 
