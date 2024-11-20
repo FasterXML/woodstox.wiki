@@ -1,4 +1,4 @@
-# Woodstox configuration basics
+### Woodstox configuration basics
 
 Beyond standard Stax and SAX configurability, Woodstox allows much wider variety of configuration. When using Stax API, all configuration uses the same standard Stax API, regardless of whether setting itself is defined as part of Stax:
 
@@ -19,7 +19,7 @@ These constants can be divided into 3 different groups:
 
 In this first entry of a (brief) series, let’s have a look at the first category.
 
-# Standard Stax Properties
+### Standard Stax Properties
 
 Set of standard properties is covered by JDK Javadocs (and I link entries below). Most are `Boolean` valued: I only mention type if it is something different.
 
@@ -38,6 +38,6 @@ If disabled, entities are only reported as entity references; if enabled, entiti
 
 * [IS_REPAIRING_NAMESPACES](http://docs.oracle.com/javase/7/docs/api/javax/xml/stream/XMLOutputFactory.html#IS_REPAIRING_NAMESPACES): more properly should be called “automatic namespaces”, enabling of which removes need to declared namespace bindings before use. If enabled, passing of namespace prefixes is optional, and all namespace declarations are automatically written by XMLStreamWriter. If disabled, caller must explicitly write namespace declarations. Note that in latter case it is possible that output is not namespace-compliant in cases where namespace declarations (bindings) are missing or misplaced.
 
-# Stax2 and Woodstox-specific properties
+### Stax2 and Woodstox-specific properties
 
 Stay tuned for more on wider sets of configuration beyond basic Stax configuration settings!
