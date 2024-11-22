@@ -1,6 +1,4 @@
-See also:
-* [[Configuring Woodstox I ‐ Basic Stax Properties]]
-* [[Configuring Woodstox III ‐ Woodstox‐Specific Properties]]
+<-- back to previous chapter [[Configuring Woodstox I ‐ Basic Stax Properties]]
 
 ## Another way to configure: profiles
 
