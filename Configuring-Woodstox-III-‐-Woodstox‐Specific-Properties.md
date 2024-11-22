@@ -1,3 +1,4 @@
+<-- back to previous chapter [[Configuring Woodstox II ‐ Stax2 Properties]]
 
 ## Finding Property name definitions
 
