@@ -45,9 +45,9 @@ Release notes:
 ### Usage documentation
 
 * Configuration properties for Woodstox:
-    * [Regular Stax properties](https://medium.com/@cowtowncoder/configuring-woodstox-xml-parser-basic-stax-properties-39bdf88c18ec)
-    * [Stax2 properties](https://medium.com/@cowtowncoder/configuring-woodstox-xml-parser-stax2-properties-c80ef5a32ef1)
-    * [Woodstox-specific properties](https://medium.com/@cowtowncoder/configuring-woodstox-xml-parser-woodstox-specific-properties-1ce5030a5173)
+    * [[Regular Stax properties|Configuring Woodstox I ‐ Basic Stax Properties]]
+    * [[Stax2 properties|Configuring Woodstox II ‐ Stax2 Properties]]
+    * [[Woodstox-specific properties|Configuring Woodstox III ‐ Woodstox‐Specific Properties]]
 
 ## Download
 
