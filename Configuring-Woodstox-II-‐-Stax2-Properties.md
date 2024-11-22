@@ -1,6 +1,8 @@
-## Stax2 properties
+See also:
+* [[Configuring Woodstox I ‐ Basic Stax Properties]]
+* [[Configuring Woodstox III ‐ Woodstox‐Specific Properties]]
 
-### Another way to configure: profiles
+## Another way to configure: profiles
 
 As mentioned earlier, the standard Stax way of configuring anything is through factories, using `setProperty(name, value)` method. This applies to Stax2 as well.
 
@@ -20,7 +22,7 @@ But there is also another mechanism for applying “profiles”: group of settin
 * [configureForXmlConformance](http://fasterxml.github.io/stax2-api/javadoc/4.0.0/org/codehaus/stax2/XMLOutputFactory2.html#configureForXmlConformance()): enable all validation options to try to prevent any potential well-formedness problems (f.ex wrt namespace bindings) — but not all repairing options
 * [configureForSpeed](http://fasterxml.github.io/stax2-api/javadoc/4.0.0/org/codehaus/stax2/XMLOutputFactory2.html#configureForSpeed()): optimizes for output performance: will disable validation operations that require scanning over contents; in a way opposite of conformance/robustness profiles.
 
-### Stax2 configuration properties
+## Stax2 configuration properties
 
 Use of profiles sets values for multiple properties (sometimes both plain Stax and Stax2 properties). But it is always possible to also set individual properties directly. Let’s have a look at what Stax2-extension properties exist and are supported by Woodstox. Note: most are `Boolean` valued: I only mention type if it is something other than Boolean.
 
@@ -43,3 +45,7 @@ NOTE: reading DTDValidationSchema is worth its own article, but basically entry 
 * [P_AUTO_CLOSE_OUTPUT](http://fasterxml.github.io/stax2-api/javadoc/4.0.0/org/codehaus/stax2/XMLOutputFactory2.html#P_AUTO_CLOSE_OUTPUT) (default: `false`): similar to `P_AUTO_CLOSE_INPUT`, determines whether underlying `OutputStream` or `Writer` is automatically closed when `XMLStreamWriter` is closed — default is `false` due to Stax 1.0 specification mandating this behavior.
 * [P_AUTOMATIC_EMPTY_ELEMENTS](http://fasterxml.github.io/stax2-api/javadoc/4.0.0/org/codehaus/stax2/XMLOutputFactory2.html#P_AUTOMATIC_EMPTY_ELEMENTS) (default: `true`): When a sequence of `START_ELEMENT` and `END_ELEMENT` is output — with possible attributes in-between, but no child elements or textual content, it is possible to output either so-called empty element (like `<element />`) or fully-written out pair (`<element></element>`). If set to `true`, empty element is written; if `false`, separate start/end tags are written.
 * [P_AUTOMATIC_NS_PREFIX](http://fasterxml.github.io/stax2-api/javadoc/4.0.0/org/codehaus/stax2/XMLOutputFactory2.html#P_AUTOMATIC_NS_PREFIX) (default: `"wstxns"`): When using “repairing: writer mode in which namespace URIs are automatically bound, namespace prefixes are generated using this String as the beginning, followed by a sequence number to keep prefixes unique.
+
+## And last but not least, Woodstox-specific properties
+
+Now that we have covered 2 out of 3 properties sets, we are almost ready to have a look at the largest set of properties: ones specific (for now) to Woodstox itself: [[Configuring Woodstox III ‐ Woodstox‐Specific Properties]].
