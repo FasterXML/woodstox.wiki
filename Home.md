@@ -10,7 +10,7 @@ Woodstox follows [Apache versioning](https://apr.apache.org/versioning.html) con
 
 Release notes:
 
-* [7.1.x](Woodstox-Release-7.1) (last: 7.1.0 -- 22-Oct-2024)
+* [7.1.x](Woodstox-Release-7.1) (last: 7.1.1 -- 28-May-2025)
 * [7.0.x](Woodstox-Release-7.0) (last: 7.0.0 -- 22-Jun-2024)
 * [6.7.x](Woodstox-Release-6.7) (last: 6.7.0 -- 22-Jun-2024)
 * [6.6.x](Woodstox-Release-6.6) (last: 6.6.2 -- 26-Mar-2024)
@@ -57,7 +57,7 @@ The most convenient method for using Jackson is to use Maven repositories and bu
 
 Open branches:
 
-* [7.1.0](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/7.1.0/woodstox-core-7.1.0.jar) (22-Oct-2024)
+* [7.1.1](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/7.1.1/woodstox-core-7.1.1.jar) (28-May-2025)
 * [6.7.0](https://repo1.maven.org/maven2/com/fasterxml/woodstox/woodstox-core/6.7.0/woodstox-core-6.7.0.jar) (22-Jun-2024)
 
 Closed branches:
