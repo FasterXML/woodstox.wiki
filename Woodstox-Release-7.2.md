@@ -1,0 +1,23 @@
+Woodstox 7.2 is a minor version update over 7.0 and follows Semantic Versioning rules
+
+## Compatibility
+
+Minimum JDK requirement is JDK 8 (Java 8).
+
+## Releases
+
+### 7.2.0 (not yet released)
+
+* [#95](../issues/95): `BaseStreamWriter.writeRaw()` no longer closes an open start element (NOTE: behavior change; existing callers that relied on the auto-close must now emit an empty `writeCharacters("")` or other element-body call before writing post-attribute content with `writeRaw()`)
+* [#113](../issues/113): `IllegalStateException` on closing tags; cannot recover from unbalanced close tag when it is not preceded by whitespace
+* [#179](../issues/179): `WstxValidationException`: Unknown reason (at end element </nl:nillableIntElement>) when validating a document with nillable elements
+* [#184](../issues/184): Notations declared in external DTD subsets reported as undefined when referenced from the internal subset
+* [#189](../issues/189): 'Undefined ID' not thrown when validating with `SimpleNsStreamWriter`
+* [#190](../issues/)190: 'Element <root> has no attribute "verbose"' not thrown from `RepairingNsStreamWriter` when validating against a DTD schema
+* [#226](../issues/226): `WstxSAXParser` does not inherit `XMLResolver` configuration from underlying `WstxInputFactory`
+* [#231](../issues/231): Fix locale-dependent assertion in `TestEntityResolver`
+* [#249](../issues/249): Minor performance optimizations
+* [#250](../issues/250): Bug in `ValidatingStreamReader.getProcessedDTDSchema()`
+* [#251](../issues/251): Update `stax2-api` dependency to 4.3.0
+* [#254](../issues/254): Optimize locking on global `InternCache`
+* [#266](../issues/266): Convert "new XMLStreamException()" calls with "throwOutputError()" for writers
