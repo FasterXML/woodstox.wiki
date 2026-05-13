@@ -8,6 +8,7 @@ Minimum JDK requirement is JDK 8 (Java 8).
 
 ### 7.2.0 (not yet released)
 
+* [#12](../issues/12): Improve hashing implementation used for symbol tables for element and attribute names
 * [#95](../issues/95): `BaseStreamWriter.writeRaw()` no longer closes an open start element (NOTE: behavior change; existing callers that relied on the auto-close must now emit an empty `writeCharacters("")` or other element-body call before writing post-attribute content with `writeRaw()`)
 * [#113](../issues/113): `IllegalStateException` on closing tags; cannot recover from unbalanced close tag when it is not preceded by whitespace
 * [#156](../issues/156): Javadoc for `XMLStreamReader.getLocation()` (`BasicStreamReader`) is inconsistent with the implementation; document that Woodstox returns the start-of-event location
