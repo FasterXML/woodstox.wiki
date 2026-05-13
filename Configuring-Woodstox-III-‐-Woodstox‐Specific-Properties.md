@@ -42,6 +42,7 @@ NOTE: this refers to raw input size and NOT input size after possible entity exp
 
 And then there are many other input properties that may be configured
 
+* [P_ALLOW_XML11_ESCAPED_CHARS_IN_XML10](https://fasterxml.github.io/woodstox/javadoc/7.1/com/ctc/wstx/api/WstxInputProperties.html#P_ALLOW_XML11_ESCAPED_CHARS_IN_XML10) (since Woodstox 5.2, default: `false`): Allows decoding of those XML 1.1 character entities (control characters in ASCII range of 0x00–0x1F) that are not otherwise valid in XML 1.0
 * [P_BASE_URL](https://fasterxml.github.io/woodstox/javadoc/7.1/com/ctc/wstx/api/WstxInputProperties.html#P_BASE_URL) (default: `null`): optional context to use when resolving external DTD subsets and parsed entities, in cases where they use relative references. May be useful to define as a file path, or external http URL.
 * [P_CACHE_DTDS](https://fasterxml.github.io/woodstox/javadoc/7.1/com/ctc/wstx/api/WstxInputProperties.html#P_CACHE_DTDS) (default: `true`): allows disabling of DTD caching which is enabled by default. Most likely use case is that where caller has separate external caching of DTDs, or where public/system id used as key is not unique (and cache collisions would occur)
 * [P_CACHE_DTDS_BY_PUBLIC_ID](https://fasterxml.github.io/woodstox/javadoc/7.1/com/ctc/wstx/api/WstxInputProperties.html#P_CACHE_DTDS_BY_PUBLIC_ID) (default: `true`): specifies which identifier is used for caching (if enabled as per `P_CACHE_DTD`) — if `true` Public id is used; if `false` System id
@@ -55,7 +56,6 @@ Setting this value to `Integer.MAX_VALUE` will effectively prevent splitting of 
 NOTE: this only works for textual content — it is not possible to support for attribute values (as there are no separate tokens; attributes are accessible via `START_ELEMENT` token only)
 * [P_VALIDATE_TEXT_CHARS](https://fasterxml.github.io/woodstox/javadoc/7.1/com/ctc/wstx/api/WstxInputProperties.html#P_VALIDATE_TEXT_CHARS) (default: `true`): XML specification requires verification that character segments only contain characters legal for XML specification (version 1.0 or 1.1, depending on xml declaration), and reporting error (by throwing exception) if illegal character (such as most of control codes in 0x00–0x1F range) is encountered. By disabling this property it is possible to prevent this validation; either to allow inclusion of otherwise illegal characters (that is, processing of non-wellformed “xml” content), or to achieve minor performance gain (as validation adds some amount of processing cost — however, typically not enough for it to really matter)  
 **NOTE!** As of now (March 2018) this feature is **NOT YET implemented** — see [this issue](https://github.com/FasterXML/woodstox/issues/37) for details.
-* [P_ALLOW_XML11_ESCAPED_CHARS_IN_XML10](https://fasterxml.github.io/woodstox/javadoc/7.1/com/ctc/wstx/api/WstxInputProperties.html#P_ALLOW_XML11_ESCAPED_CHARS_IN_XML10) (since Woodstox 5.2, default: `false`): Allows decoding of those XML 1.1 character entities (control characters in ASCII range of 0x00–0x1F) that are not otherwise valid in XML 1.0
 
 ## Woodstox-specific output properties, validation
 
