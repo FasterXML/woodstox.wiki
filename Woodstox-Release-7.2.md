@@ -13,7 +13,8 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#179](../issues/179): `WstxValidationException`: Unknown reason (at end element </nl:nillableIntElement>) when validating a document with nillable elements
 * [#184](../issues/184): Notations declared in external DTD subsets reported as undefined when referenced from the internal subset
 * [#189](../issues/189): 'Undefined ID' not thrown when validating with `SimpleNsStreamWriter`
-* [#190](../issues/)190: 'Element <root> has no attribute "verbose"' not thrown from `RepairingNsStreamWriter` when validating against a DTD schema
+* [#190](../issues/190): 'Element <root> has no attribute "verbose"' not thrown from `RepairingNsStreamWriter` when validating against a DTD schema
+* [#201](../issues/201): `BufferingXmlWriter` does not check for invalid characters in CDATA / COMMENT / PI content
 * [#226](../issues/226): `WstxSAXParser` does not inherit `XMLResolver` configuration from underlying `WstxInputFactory`
 * [#231](../issues/231): Fix locale-dependent assertion in `TestEntityResolver`
 * [#249](../issues/249): Minor performance optimizations
