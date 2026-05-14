@@ -27,3 +27,4 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#254](../issues/254): Optimize locking on global `InternCache`
 * [#266](../issues/266): Convert "new XMLStreamException()" calls with "throwOutputError()" for writers
 * [#279](../issues/279): Deprecate unused/unsupported property `WstxInputProperties.P_VALIDATE_TEXT_CHARS`
+* [#286](../issues/286): Convert tests from JUnit4 to JUnit5
