@@ -26,3 +26,4 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#251](../issues/251): Update `stax2-api` dependency to 4.3.0
 * [#254](../issues/254): Optimize locking on global `InternCache`
 * [#266](../issues/266): Convert "new XMLStreamException()" calls with "throwOutputError()" for writers
+* [#279](../issues/279): Deprecate unused/unsupported property `WstxInputProperties.P_VALIDATE_TEXT_CHARS`
