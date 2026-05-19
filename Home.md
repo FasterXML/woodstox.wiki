@@ -10,7 +10,7 @@ Woodstox follows [Apache versioning](https://apr.apache.org/versioning.html) con
 
 Release notes:
 
-* [7.2.x](Woodstox-Release-7.2) (not yet released as of May 2026)
+* [7.2.x](Woodstox-Release-7.2) (last: 7.2.0 -- 19-May-2026)
 * [7.1.x](Woodstox-Release-7.1) (last: 7.1.1 -- 28-May-2025)
 * [7.0.x](Woodstox-Release-7.0) (last: 7.0.0 -- 22-Jun-2024)
 * [6.7.x](Woodstox-Release-6.7) (last: 6.7.0 -- 22-Jun-2024)
@@ -29,6 +29,7 @@ Release notes:
 
 ### Javadocs
 
+* [7.2](https://fasterxml.github.io/woodstox/javadoc/7.2/)
 * [7.1](https://fasterxml.github.io/woodstox/javadoc/7.1/)
 * [7.0](https://fasterxml.github.io/woodstox/javadoc/7.0/) (no changes since 6.6 but requires Java 8)
 * [6.6](https://fasterxml.github.io/woodstox/javadoc/6.6/)
