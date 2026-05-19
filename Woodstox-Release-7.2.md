@@ -14,6 +14,7 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#95](../issues/95): `BaseStreamWriter.writeRaw()` no longer closes an open start element (NOTE: behavior change; existing callers that relied on the auto-close must now emit an empty `writeCharacters("")` or other element-body call before writing post-attribute content with `writeRaw()`)
 * [#113](../issues/113): `IllegalStateException` on closing tags; cannot recover from unbalanced close tag when it is not preceded by whitespace
 * [#156](../issues/156): Javadoc for `XMLStreamReader.getLocation()` (`BasicStreamReader`) is inconsistent with the implementation; document that Woodstox returns the start-of-event location
+* [#162](../issues/162): Add support for `XMLConstants.ACCESS_EXTERNAL_DTD`
 * [#179](../issues/179): `WstxValidationException`: Unknown reason (at end element </nl:nillableIntElement>) when validating a document with nillable elements
 * [#184](../issues/184): Notations declared in external DTD subsets reported as undefined when referenced from the internal subset
 * [#189](../issues/189): 'Undefined ID' not thrown when validating with `SimpleNsStreamWriter`
