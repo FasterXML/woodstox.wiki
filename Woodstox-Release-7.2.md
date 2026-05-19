@@ -6,7 +6,7 @@ Minimum JDK requirement is JDK 8 (Java 8).
 
 ## Releases
 
-### 7.2.0 (not yet released)
+### 7.2.0 (19-May-2026)
 
 * [#12](../issues/12): Improve hashing implementation used for symbol tables for element and attribute names
 * [#33](../issues/33): `xml:lang` attribute not handled correctly by `XMLStreamReader2` using DTD validation
