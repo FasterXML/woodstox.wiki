@@ -6,6 +6,15 @@ Minimum JDK requirement is JDK 8 (Java 8).
 
 ## Releases
 
+### 7.2.1 (07-Jun-2026)
+
+* [#290](../issues/290): Regression in 7.2.0: `writeRaw()` no longer closing an open start element (from #95) breaks emitting whitespace after start/end tags; reverted #95 so `writeRaw()` again closes an open start element
+* [#291](../issues/291): Reject overlong UTF-8 sequences in `UTF8Reader`
+* [#292](../issues/292): Text corruption (in element content and attribute values) with `doTreatCharRefsAsEnts` enabled when a character reference is split across the internal input buffer boundary
+* [#293](../pull/293): Reject out-of-range code points in `UTF32Reader`
+* [#297](../pull/297): NMTOKEN default value validation skips first character
+* [#299](../pull/299): NMTOKENS default value validation for single-character tokens
+
 ### 7.2.0 (19-May-2026)
 
 * [#12](../issues/12): Improve hashing implementation used for symbol tables for element and attribute names
