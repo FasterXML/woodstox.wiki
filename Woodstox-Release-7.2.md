@@ -6,6 +6,10 @@ Minimum JDK requirement is JDK 8 (Java 8).
 
 ## Releases
 
+### 7.2.2 (not yet released)
+
+* [#299](../pull/301): Reject U+00D7 and U+00F7 in `is11NameChar()`
+
 ### 7.2.1 (07-Jun-2026)
 
 * [#290](../issues/290): Regression in 7.2.0: `writeRaw()` no longer closing an open start element (from #95) breaks emitting whitespace after start/end tags; reverted #95 so `writeRaw()` again closes an open start element
