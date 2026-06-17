@@ -8,6 +8,7 @@ Minimum JDK requirement is JDK 8 (Java 8).
 
 ### 7.2.2 (not yet released)
 
+* [#300](../pull/300): Combine surrogate pairs in `BufferingXmlWriter` entity escaping
 * [#301](../pull/301): Reject U+00D7 and U+00F7 in `is11NameChar()`
 * [#303](../pull/303): Check for `]]>` in content split across input buffer boundary
 
