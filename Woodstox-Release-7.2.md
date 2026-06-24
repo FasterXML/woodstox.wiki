@@ -12,6 +12,7 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#301](../pull/301): Reject U+00D7 and U+00F7 in `is11NameChar()`
 * [#303](../pull/303): Check for `]]>` in content split across input buffer boundary
 * [#306](../pull/306): Escape tab, newline and CR in `TextEscaper.writeEscapedAttrValue()`
+* [#308](../issues/308): Regression in `NonNsStreamWriter` which causes erroneous `WstxOutputException` ("trying to write attribute '***' twice")
 
 ### 7.2.1 (07-Jun-2026)
 
