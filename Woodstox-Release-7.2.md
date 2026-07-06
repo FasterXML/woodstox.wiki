@@ -13,6 +13,7 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#303](../pull/303): Check for `]]>` in content split across input buffer boundary
 * [#306](../pull/306): Escape tab, newline and CR in `TextEscaper.writeEscapedAttrValue()`
 * [#308](../issues/308): Regression in `NonNsStreamWriter` which causes erroneous `WstxOutputException` ("trying to write attribute '***' twice")
+* [#310](../pull/310): Reject xml-decl encoding name not matching EncName
 
 ### 7.2.1 (07-Jun-2026)
 
