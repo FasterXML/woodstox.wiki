@@ -16,6 +16,7 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#310](../pull/310): Reject xml-decl encoding name not matching EncName
 * [#311](../pull/311): Reject/fix comment ending in '-' in byte-backed XML writers
 * [#316](../pull/316): Reject U+009F in xml 1.1 unescapable content in `ISOLatin1XmlWriter` (also fix `ISOLatin1XmlWriter` and `AsciiXmlWriter` writing already-flushed output a second time, when a replacing `InvalidCharHandler` is configured)
+* [#318](../pull/318): Encode DOCTYPE root name in `EncodingXmlWriter.writeDTD()`
 
 ### 7.2.1 (07-Jun-2026)
 
