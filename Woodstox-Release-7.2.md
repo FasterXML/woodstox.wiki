@@ -15,6 +15,7 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#308](../issues/308): Regression in `NonNsStreamWriter` which causes erroneous `WstxOutputException` ("trying to write attribute '***' twice")
 * [#310](../pull/310): Reject xml-decl encoding name not matching EncName
 * [#311](../pull/311): Reject/fix comment ending in '-' in byte-backed XML writers
+* [#316](../pull/316): Reject U+009F in xml 1.1 unescapable content in `ISOLatin1XmlWriter` (also fix `ISOLatin1XmlWriter` and `AsciiXmlWriter` writing already-flushed output a second time, when a replacing `InvalidCharHandler` is configured)
 
 ### 7.2.1 (07-Jun-2026)
 
