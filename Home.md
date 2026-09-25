@@ -10,6 +10,7 @@ Woodstox follows [Apache versioning](https://apr.apache.org/versioning.html) con
 
 Release notes:
 
+* [7.3.x](Woodstox-Release-7.3) (no release yet)
 * [7.2.x](Woodstox-Release-7.2) (last: 7.2.1 -- 07-Jun-2026)
 * [7.1.x](Woodstox-Release-7.1) (last: 7.1.1 -- 28-May-2025)
 * [7.0.x](Woodstox-Release-7.0) (last: 7.0.0 -- 22-Jun-2024)
