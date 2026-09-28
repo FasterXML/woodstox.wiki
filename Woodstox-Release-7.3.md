@@ -14,3 +14,4 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#333](../pull/333): Defer URL construction for system id of `Source` input in `WstxInputFactory`
 * [#334](../issues/334): `BufferingXmlWriter.writeCData(char[], off, len)` misses `]]>` when `off > 0`
 * [#336](../issues/336): `MergedReader`: single char `read()` truncates chars above U+00FF
+* [#341](../issues/341): Performance: Speed up text scanning in `BasicStreamReader` with branch-less special char check
