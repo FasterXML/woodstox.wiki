@@ -12,3 +12,4 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#327](../issues/327): Shared symbol table doesn't learn new names when a reader's addition triggers rehash
 * [#331](../pull/331): Update to `stax2-api` 4.3.1
 * [#333](../pull/333): Defer URL construction for system id of `Source` input in `WstxInputFactory`
+* [#334](../issues/334): `BufferingXmlWriter.writeCData(char[], off, len)` misses `]]>` when `off > 0`
