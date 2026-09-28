@@ -13,3 +13,4 @@ Minimum JDK requirement is JDK 8 (Java 8).
 * [#331](../pull/331): Update to `stax2-api` 4.3.1
 * [#333](../pull/333): Defer URL construction for system id of `Source` input in `WstxInputFactory`
 * [#334](../issues/334): `BufferingXmlWriter.writeCData(char[], off, len)` misses `]]>` when `off > 0`
+* [#336](../issues/336): `MergedReader`: single char `read()` truncates chars above U+00FF
