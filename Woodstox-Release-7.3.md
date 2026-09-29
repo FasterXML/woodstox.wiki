@@ -6,7 +6,7 @@ Minimum JDK requirement is JDK 8 (Java 8).
 
 ## Releases
 
-### 7.3.0 (not yet released)
+### 7.3.0 (29-Sep-2026)
 
 * [#305](../pull/305): Fix XML 1.1 Restricted Character Validation for Reader Inputs
 * [#327](../issues/327): Shared symbol table doesn't learn new names when a reader's addition triggers rehash
